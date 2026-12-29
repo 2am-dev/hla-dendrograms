@@ -1,0 +1,12 @@
+gene,variant,label,n,boot,region,n_nulls,n_excl
+DQA1,exon,exon2,235,100,ref[28:109] star-projected with insertion columns,26,3
+DPA1,exon,exon2,187,100,ref[34:115],12,31
+A,exon,exon23,4293,0,ref[25:206],157,351
+A,full,full,3296,0,"full-length precursor, ref span 365 aa",0,0
+B,exon,exon23,5512,0,ref[25:206],110,304
+B,full,full,4012,0,"full-length precursor, ref span 362 aa",0,0
+C,exon,exon23,4016,0,ref[25:206],98,356
+C,full,full,3394,0,"full-length precursor, ref span 366 aa",0,0
+DRB1,exon,exon2,2059,100,ref[34:123],53,129
+DQB1,exon,exon2,1040,100,ref[37:126],60,82
+DPB1,exon,exon2,1093,100,ref[34:121],90,98
