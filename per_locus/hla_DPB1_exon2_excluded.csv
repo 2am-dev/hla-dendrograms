@@ -1,0 +1,189 @@
+allele,reason
+DPB1*120:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*218:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*450:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*570:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*598:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*661:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*696:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*838:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*867:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*868:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*870:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*872:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*875:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*911:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*919:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*1041:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*1169:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*1285:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*1288:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*1588:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*1843:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*1900:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*1953:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*1969:01N,unmappable/indel vs reference (no gap-free region extract)
+DPB1*26:01:01,region not covered by sequence
+DPB1*56:01,region not covered by sequence
+DPB1*61:01N,region not covered by sequence
+DPB1*64:01N,region not covered by sequence
+DPB1*73:01,region not covered by sequence
+DPB1*74:01,region not covered by sequence
+DPB1*154:01N,region not covered by sequence
+DPB1*161:01N,region not covered by sequence
+DPB1*216:01N,region not covered by sequence
+DPB1*357:01N,region not covered by sequence
+DPB1*382:01N,region not covered by sequence
+DPB1*401:01:01N,region not covered by sequence
+DPB1*401:01:02N,region not covered by sequence
+DPB1*403:01N,region not covered by sequence
+DPB1*455:01N,region not covered by sequence
+DPB1*507:01N,region not covered by sequence
+DPB1*551:01N,region not covered by sequence
+DPB1*657:01N,region not covered by sequence
+DPB1*691:01N,region not covered by sequence
+DPB1*693:01N,region not covered by sequence
+DPB1*697:01Q,region not covered by sequence
+DPB1*712:01N,region not covered by sequence
+DPB1*738:01N,region not covered by sequence
+DPB1*743:01N,region not covered by sequence
+DPB1*748:01N,region not covered by sequence
+DPB1*821:01N,region not covered by sequence
+DPB1*831:01N,region not covered by sequence
+DPB1*844:01N,region not covered by sequence
+DPB1*865:01N,region not covered by sequence
+DPB1*869:01N,region not covered by sequence
+DPB1*873:01N,region not covered by sequence
+DPB1*874:01N,region not covered by sequence
+DPB1*877:01N,region not covered by sequence
+DPB1*917:01N,region not covered by sequence
+DPB1*934:01Q,region not covered by sequence
+DPB1*936:01Q,region not covered by sequence
+DPB1*959:01N,region not covered by sequence
+DPB1*960:01N,region not covered by sequence
+DPB1*984:01N,region not covered by sequence
+DPB1*1029:01N,region not covered by sequence
+DPB1*1044:01N,region not covered by sequence
+DPB1*1045:01N,region not covered by sequence
+DPB1*1070:01N,region not covered by sequence
+DPB1*1079:01N,region not covered by sequence
+DPB1*1084:01N,region not covered by sequence
+DPB1*1092:01Q,region not covered by sequence
+DPB1*1148:01Q,region not covered by sequence
+DPB1*1154:01N,region not covered by sequence
+DPB1*1191:01N,region not covered by sequence
+DPB1*1193:01N,region not covered by sequence
+DPB1*1228:01N,region not covered by sequence
+DPB1*1279:01N,region not covered by sequence
+DPB1*1291:01N,region not covered by sequence
+DPB1*1334:01N,region not covered by sequence
+DPB1*1350:01N,region not covered by sequence
+DPB1*1357:01N,region not covered by sequence
+DPB1*1423:01N,region not covered by sequence
+DPB1*1488:01N,region not covered by sequence
+DPB1*1517:01N,region not covered by sequence
+DPB1*1526:01N,region not covered by sequence
+DPB1*1538:01N,region not covered by sequence
+DPB1*1645:01N,region not covered by sequence
+DPB1*1650:01N,region not covered by sequence
+DPB1*1660:01N,region not covered by sequence
+DPB1*1662:01N,region not covered by sequence
+DPB1*1838:01N,region not covered by sequence
+DPB1*1853:01N,region not covered by sequence
+DPB1*1863:01N,region not covered by sequence
+DPB1*1869:01N,region not covered by sequence
+DPB1*1882:01N,region not covered by sequence
+DPB1*1899:01N,region not covered by sequence
+DPB1*1901:01N,region not covered by sequence
+DPB1*1932:01N,region not covered by sequence
+DPB1*1955:01N,region not covered by sequence
+DPB1*04:01:01:24N,"null allele (N) - excluded from tree, listed"
+DPB1*159:01N,"null allele (N) - excluded from tree, listed"
+DPB1*328:01N,"null allele (N) - excluded from tree, listed"
+DPB1*700:01N,"null allele (N) - excluded from tree, listed"
+DPB1*724:01N,"null allele (N) - excluded from tree, listed"
+DPB1*732:01N,"null allele (N) - excluded from tree, listed"
+DPB1*754:01N,"null allele (N) - excluded from tree, listed"
+DPB1*756:01N,"null allele (N) - excluded from tree, listed"
+DPB1*777:01N,"null allele (N) - excluded from tree, listed"
+DPB1*786:01:01N,"null allele (N) - excluded from tree, listed"
+DPB1*786:01:02N,"null allele (N) - excluded from tree, listed"
+DPB1*792:01N,"null allele (N) - excluded from tree, listed"
+DPB1*794:01N,"null allele (N) - excluded from tree, listed"
+DPB1*800:01N,"null allele (N) - excluded from tree, listed"
+DPB1*862:01N,"null allele (N) - excluded from tree, listed"
+DPB1*866:01N,"null allele (N) - excluded from tree, listed"
+DPB1*871:01N,"null allele (N) - excluded from tree, listed"
+DPB1*876:01N,"null allele (N) - excluded from tree, listed"
+DPB1*878:01N,"null allele (N) - excluded from tree, listed"
+DPB1*894:01N,"null allele (N) - excluded from tree, listed"
+DPB1*925:01N,"null allele (N) - excluded from tree, listed"
+DPB1*941:01N,"null allele (N) - excluded from tree, listed"
+DPB1*950:01N,"null allele (N) - excluded from tree, listed"
+DPB1*974:01N,"null allele (N) - excluded from tree, listed"
+DPB1*985:01N,"null allele (N) - excluded from tree, listed"
+DPB1*986:01N,"null allele (N) - excluded from tree, listed"
+DPB1*995:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1098:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1112:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1121:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1135:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1202:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1256:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1260:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1269:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1275:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1299:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1325:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1332:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1338:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1364:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1375:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1398:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1415:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1416:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1430:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1439:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1440:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1442:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1449:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1455:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1463:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1478:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1482:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1487:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1500:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1512:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1542:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1548:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1581:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1607:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1612:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1661:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1663:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1667:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1677:01:01:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1677:01:01:02N,"null allele (N) - excluded from tree, listed"
+DPB1*1686:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1713:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1728:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1775:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1786:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1792:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1807:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1808:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1822:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1828:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1829:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1842:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1844:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1851:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1864:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1874:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1893:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1927:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1928:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1930:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1931:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1952:01N,"null allele (N) - excluded from tree, listed"
+DPB1*1970:01N,"null allele (N) - excluded from tree, listed"
