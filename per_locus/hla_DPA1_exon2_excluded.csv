@@ -1,0 +1,44 @@
+allele,reason
+DPA1*01:123N,unmappable/indel vs reference (no gap-free region extract)
+DPA1*01:154N,unmappable/indel vs reference (no gap-free region extract)
+DPA1*02:80N,unmappable/indel vs reference (no gap-free region extract)
+DPA1*02:148N,unmappable/indel vs reference (no gap-free region extract)
+DPA1*01:03:02,region not covered by sequence
+DPA1*01:07,region not covered by sequence
+DPA1*01:21Q,region not covered by sequence
+DPA1*01:32N,region not covered by sequence
+DPA1*01:35N,region not covered by sequence
+DPA1*01:66N,region not covered by sequence
+DPA1*01:114N,region not covered by sequence
+DPA1*01:119N,region not covered by sequence
+DPA1*01:120N,region not covered by sequence
+DPA1*01:137N,region not covered by sequence
+DPA1*01:147N,region not covered by sequence
+DPA1*01:171Q,region not covered by sequence
+DPA1*01:217N,region not covered by sequence
+DPA1*01:241N,region not covered by sequence
+DPA1*01:254N,region not covered by sequence
+DPA1*02:02:03,region not covered by sequence
+DPA1*02:52N,region not covered by sequence
+DPA1*02:56Q,region not covered by sequence
+DPA1*02:66:01N,region not covered by sequence
+DPA1*02:66:02N,region not covered by sequence
+DPA1*02:94N,region not covered by sequence
+DPA1*02:108N,region not covered by sequence
+DPA1*02:133N,region not covered by sequence
+DPA1*02:140N,region not covered by sequence
+DPA1*02:174N,region not covered by sequence
+DPA1*03:10N,region not covered by sequence
+DPA1*03:19N,region not covered by sequence
+DPA1*01:29N,"null allele (N) - excluded from tree, listed"
+DPA1*01:55N,"null allele (N) - excluded from tree, listed"
+DPA1*01:79N,"null allele (N) - excluded from tree, listed"
+DPA1*01:168N,"null allele (N) - excluded from tree, listed"
+DPA1*01:219N,"null allele (N) - excluded from tree, listed"
+DPA1*01:236N,"null allele (N) - excluded from tree, listed"
+DPA1*02:13N,"null allele (N) - excluded from tree, listed"
+DPA1*02:32N,"null allele (N) - excluded from tree, listed"
+DPA1*02:41N,"null allele (N) - excluded from tree, listed"
+DPA1*02:74N,"null allele (N) - excluded from tree, listed"
+DPA1*02:147N,"null allele (N) - excluded from tree, listed"
+DPA1*03:11N,"null allele (N) - excluded from tree, listed"
