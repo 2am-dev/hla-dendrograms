@@ -1,0 +1,27 @@
+locus,family,alleles,allele_groups_2field,first_field_groups
+B,Class I (A/B/C/E/F/G),11250,7061,36
+C,Class I (A/B/C/E/F/G),9416,5625,14
+A,Class I (A/B/C/E/F/G),9279,5873,21
+DRB1,Class II (DR/DQ/DP/DM/DO),4023,2756,13
+DPB1,Class II (DR/DQ/DP/DM/DO),3170,1974,1972
+DQB1,Class II (DR/DQ/DP/DM/DO),3120,1974,5
+DQA1,Class II (DR/DQ/DP/DM/DO),1055,561,6
+DPA1,Class II (DR/DQ/DP/DM/DO),956,474,4
+DRB3,Class II (DR/DQ/DP/DM/DO),771,498,3
+MICA,Class I-related (MICA/MICB/HFE),728,143,291
+E,Class I (A/B/C/E/F/G),390,156,1
+MICB,Class I-related (MICA/MICB/HFE),372,42,71
+DRB4,Class II (DR/DQ/DP/DM/DO),356,230,2
+DRB5,Class II (DR/DQ/DP/DM/DO),269,213,2
+G,Class I (A/B/C/E/F/G),204,71,1
+DOA,Class II (DR/DQ/DP/DM/DO),169,20,1
+DMB,Class II (DR/DQ/DP/DM/DO),165,9,1
+F,Class I (A/B/C/E/F/G),139,36,1
+DRA,Class II (DR/DQ/DP/DM/DO),129,20,1
+DOB,Class II (DR/DQ/DP/DM/DO),125,23,1
+DMA,Class II (DR/DQ/DP/DM/DO),106,12,1
+TAP2,Antigen processing (TAP1/2),106,13,2
+DQA2,Class II (DR/DQ/DP/DM/DO),42,11,1
+DQB2,Class II (DR/DQ/DP/DM/DO),41,10,1
+TAP1,Antigen processing (TAP1/2),19,12,6
+HFE,Class I-related (MICA/MICB/HFE),6,1,4
